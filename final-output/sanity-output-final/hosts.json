@@ -1,0 +1,21 @@
+{
+	"HostsToReplicas": {
+		"node1": [
+			1
+		],
+		"node2": [
+			2
+		],
+		"node3": [
+			3
+		],
+		"node4": [
+			4
+		]
+	},
+	"HostsToClients": {
+		"node5": [
+			1
+		]
+	}
+}
